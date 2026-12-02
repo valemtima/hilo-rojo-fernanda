@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21050d">
+  <title>Mi hilo rojo | Fernanda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="edge-hearts" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true"></div>
+
+  <main class="scene">
+    <p class="eyebrow">UNA HISTORIA ESCRITA POR EL DESTINO</p>
+
+    <section class="thread-stage" aria-label="Animación del hilo rojo">
+      <canvas id="threadCanvas"></canvas>
+      <div class="intro-copy" id="introCopy">
+        <h1 id="nameText">Fernanda</h1>
+        <p>Mi hilo rojo siempre me lleva a ti</p>
+      </div>
+    </section>
+
+    <section class="gift-section" id="giftSection">
+      <p class="gift-hint">Hay algo que quiero contarte...</p>
+
+      <div class="scroll-wrap" id="scrollWrap" role="button" tabindex="0" aria-label="Desatar el lazo y abrir la carta">
+        <!-- Rodillo superior -->
+        <div class="scroll-roller top" aria-hidden="true">
+          <span class="knob left"></span>
+          <span class="knob right"></span>
+        </div>
+
+        <!-- Cuerpo del pergamino -->
+        <div class="scroll-paper">
+          <div class="paper-inner-border" aria-hidden="true"></div>
+          <div class="corner-vine tl" aria-hidden="true">❧</div>
+          <div class="corner-vine tr" aria-hidden="true">❧</div>
+          <div class="corner-vine bl" aria-hidden="true">❧</div>
+          <div class="corner-vine br" aria-hidden="true">❧</div>
+
+          <article class="letter">
+            <p class="letter-kicker">✦ PARA TI, CON TODO MI AMOR  ✦</p>
+            <h2>Mi querida niña</h2>
+            <div class="letter-divider" aria-hidden="true"><span>♥</span></div>
+            <p>
+              A veces pienso en todas las vueltas que da la vida y en lo bonito
+              que es que, entre tantos caminos posibles, el mío haya encontrado
+              el tuyo.
+            </p>
+            <p>
+              Si existe un hilo rojo que une a las personas destinadas a
+              encontrarse, quiero creer que el mío siempre supo dónde buscarte.
+              No importa cuántas vueltas dé, siempre encuentra el camino hacia ti.
+            </p>
+           
+            <p class="signature">Con todo mi amor,<br><span>Siempre tú y yo ♡</span></p>
+          </article>
+        </div>
+
+        <!-- Rodillo inferior -->
+        <div class="scroll-roller bottom" aria-hidden="true">
+          <span class="knob left"></span>
+          <span class="knob right"></span>
+        </div>
+
+        <!-- Cinta y moño de satén rojo en el pergamino cerrado -->
+        <div class="ribbon" id="ribbon" aria-hidden="true">
+          <span class="ribbon-band"></span>
+          <span class="ribbon-bow left"></span>
+          <span class="ribbon-bow right"></span>
+          <span class="ribbon-tail left"></span>
+          <span class="ribbon-tail right"></span>
+          <span class="ribbon-knot"></span>
+        </div>
+      </div>
+
+      <p class="tap-hint" id="tapHint">Toca el pergamino para desatar el lazo y abrirlo</p>
+    </section>
+
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Reproducir música</span>
+    </button>
+    <audio id="backgroundMusic" loop preload="auto">
+      <source src="fernanda.mp3" type="audio/mpeg">
+    </audio>
+    <p class="footer-note">Hecho con amor, para alguien especial ♥</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
